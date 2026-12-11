@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ren Store | متجر رن - أرخص أسعار روبلوكس والحسابات</title>
+  <meta name="description" content="Ren Store - متجر رن لبيع حسابات روبلوكس والروبلوكس والعناصر بأرخص الأسعار، دفع آمن وسريع.">
+  <meta property="og:title" content="Ren Store | متجر رن">
+  <meta property="og:description" content="أرخص أسعار حسابات روبلوكس والروبلوكس والعناصر - تسوق الآن">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%237c3aed'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>R</text></svg>">
+</head>
+<body>
+
+  <!-- ===== الشريط العلوي (تنبيه متحرك) ===== -->
+  <div class="top-strip">
+    <div class="strip-track">
+      <span>🔥 عروض حصرية — أرخص أسعار روبلوكس في السوق 🔥</span>
+      <span>⚡ تسليم فوري خلال دقائق ⚡</span>
+      <span>🛡️ دفع آمن 100% 🛡️</span>
+      <span>👑 Ren Store — متجرك الموثوق 👑</span>
+      <span>🔥 عروض حصرية — أرخص أسعار روبلوكس في السوق 🔥</span>
+      <span>⚡ تسليم فوري خلال دقائق ⚡</span>
+      <span>🛡️ دفع آمن 100% 🛡️</span>
+      <span>👑 Ren Store — متجرك الموثوق 👑</span>
+    </div>
+  </div>
+
+  <!-- ===== الهيدر ===== -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand-wrap">
+        <a href="#" class="logo" aria-label="Ren Store">
+          <span class="logo-badge">R</span>
+          <span class="logo-text">Ren <em>Store</em></span>
+        </a>
+        <span class="by-badge">By : Darvis</span>
+      </div>
+
+      <nav class="nav" id="mainNav">
+        <a href="#home" class="nav-link active">الرئيسية</a>
+        <a href="#products" class="nav-link">المنتجات</a>
+        <a href="#why" class="nav-link">لماذا نحن؟</a>
+        <a href="#payments" class="nav-link">طرق الدفع</a>
+        <a href="#contact" class="nav-link">تواصل معنا</a>
+        <button class="nav-link admin-link" id="adminOpenBtn">⚙️ لوحة الأدمن</button>
+      </nav>
+
+      <div class="header-actions">
+        <select id="currencySelect" class="currency-select" aria-label="اختيار العملة">
+          <option value="USD">🇺🇸 USD $</option>
+          <option value="SAR">🇸🇦 SAR ﷼</option>
+          <option value="AED">🇦🇪 AED د.إ</option>
+          <option value="KWD">🇰🇼 KWD د.ك</option>
+          <option value="QAR">🇶🇦 QAR ر.ق</option>
+          <option value="BHD">🇧🇭 BHD د.ب</option>
+          <option value="OMR">🇴🇲 OMR ر.ع</option>
+          <option value="EGP">🇪🇬 EGP ج.م</option>
+          <option value="JOD">🇯🇴 JOD د.أ</option>
+          <option value="TRY">🇹🇷 TRY ₺</option>
+        </select>
+
+        <button class="cart-btn" id="cartOpenBtn" aria-label="السلة">
+          🛒
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <button class="burger" id="burgerBtn" aria-label="القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== البانر الرئيسي ===== -->
+    <section class="hero" id="home">
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="hero-glow hero-glow-3"></div>
+      <div class="hero-particles" id="heroParticles"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="hero-tag">✨ المتجر الأول والأفخم في عالم روبلوكس ✨</div>
+          <h1 class="hero-title">
+            <span class="gradient-text">Ren Store</span>
+            <span class="hero-subtitle">حيث تبدأ المغامرة</span>
+          </h1>
+          <p class="hero-desc">
+            اكتشف عالمًا فاخرًا من <strong>حسابات روبلوكس</strong> و<strong>الروبلوكس</strong> و<strong>العناصر النادرة</strong> —
+            بأسعار لا تُنافس، وتسليم فوري، وضمان كامل على كل عملية شراء.
+            نُقدّم لك تجربة تسوق راقية من البداية حتى لحظة استلام طلبك. 👑
+          </p>
+          <div class="hero-cta">
+            <a href="#products" class="btn btn-primary btn-lg">🛍️ تسوّق الآن</a>
+            <a href="#contact" class="btn btn-ghost btn-lg">💬 تواصل معنا</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><span class="stat-num" data-count="12500">0</span><span class="stat-label">طلب مُسلّم</span></div>
+            <div class="stat"><span class="stat-num" data-count="9800">0</span><span class="stat-label">عميل سعيد</span></div>
+            <div class="stat"><span class="stat-num" data-count="100">0</span><span class="stat-label">% رضا</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-glow"></div>
+            <div class="hero-card-inner">
+              <div class="robux-icon">R$</div>
+              <div class="hero-card-title">Roblox Premium</div>
+              <div class="hero-card-price">من <b>$0.99</b> فقط</div>
+              <div class="hero-card-badge">الأكثر مبيعًا 🔥</div>
+            </div>
+          </div>
+          <div class="floating-chip chip-1">🎮 حسابات مميزة</div>
+          <div class="floating-chip chip-2">💎 عناصر نادرة</div>
+          <div class="floating-chip chip-3">⚡ تسليم فوري</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== شريط المزايا ===== -->
+    <section class="features-strip">
+      <div class="container features-row">
+        <div class="feature-item"><span>🚚</span> تسليم فوري</div>
+        <div class="feature-item"><span>🛡️</span> ضمان كامل</div>
+        <div class="feature-item"><span>💬</span> دعم 24/7</div>
+        <div class="feature-item"><span>💰</span> أرخص الأسعار</div>
+        <div class="feature-item"><span>🔐</span> دفع آمن</div>
+      </div>
+    </section>
+
+    <!-- ===== المنتجات ===== -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">🛍️ منتجاتنا <span class="gradient-text">الفخمة</span></h2>
+          <p class="section-desc">تشكيلة مختارة بعناية من أفضل ما قدّمه عالم روبلوكس — بجودة وجودة لا تُضاهى</p>
+        </div>
+
+        <div class="filters" id="filters">
+          <button class="filter-btn active" data-cat="all">الكل</button>
+          <button class="filter-btn" data-cat="accounts">حسابات روبلوكس</button>
+          <button class="filter-btn" data-cat="robux">روبلوكس R$</button>
+          <button class="filter-btn" data-cat="items">عناصر ومنتجات</button>
+          <button class="filter-btn" data-cat="vip">عضويات VIP</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid"><!-- تُملأ بالجافاسكربت --></div>
+      </div>
+    </section>
+
+    <!-- ===== لماذا نحن ===== -->
+    <section class="section section-alt" id="why">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">👑 لماذا <span class="gradient-text">Ren Store</span>؟</h2>
+          <p class="section-desc">لأننا نؤمن أن العميل يستحق الأفضل — وهذا وعدنا الذي نوفي به كل يوم</p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card"><div class="why-icon">⚡</div><h3>تسليم فوري</h3><p>يصلك طلبك خلال دقائق من إتمام الدفع مباشرة، بدون انتظار.</p></div>
+          <div class="why-card"><div class="why-icon">🛡️</div><h3>ضمان واستبدال</h3><p>إذا واجهت أي مشكلة في المنتج، نستبدله أو نعيد لك المبلغ كاملًا.</p></div>
+          <div class="why-card"><div class="why-icon">💎</div><h3>جودة مضمونة</h3><p>كل منتجاتنا مُختبرة ومضمونة 100% — جودة تليق باسمك.</p></div>
+          <div class="why-card"><div class="why-icon">💬</div><h3>دعم دائم</h3><p>فريقنا جاهز لخدمتك على مدار الساعة عبر واتساب وتيليجرام.</p></div>
+          <div class="why-card"><div class="why-icon">🔐</div><h3>معاملات آمنة</h3><p>جميع طرق الدفعنا مشفرة وآمنة — بياناتك عندنا في أمان تام.</p></div>
+          <div class="why-card"><div class="why-icon">🏷️</div><h3>أسعار منافسة</h3><p>نضمن لك أرخص الأسعار في السوق، وإلا فنحن نُعادل لك الفرق.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== طرق الدفع ===== -->
+    <section class="section" id="payments">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">💳 طرق <span class="gradient-text">الدفع</span></h2>
+          <p class="section-desc">ادفع بالطريقة التي تناسبك — كلها آمنة ومشفرة بالكامل</p>
+        </div>
+        <div class="payments-grid">
+          <div class="pay-card"><span class="pay-logo">🅿️</span><span>PayPal</span></div>
+          <div class="pay-card"><span class="pay-logo">🍎</span><span>Apple Pay</span></div>
+          <div class="pay-card"><span class="pay-logo">💳</span><span>Visa / Mastercard</span></div>
+          <div class="pay-card"><span class="pay-logo">🇸🇦</span><span>STC Pay</span></div>
+          <div class="pay-card"><span class="pay-logo">🏦</span><span>تحويل بنكي</span></div>
+          <div class="pay-card"><span class="pay-logo">₿</span><span>USDT / Crypto</span></div>
+        </div>
+        <p class="payments-note">🔒 جميع المعاملات محمية بتشفير SSL 256-bit — بياناتك لا تُخزَّن أبدًا على خوادمنا.</p>
+      </div>
+    </section>
+
+    <!-- ===== آراء العملاء ===== -->
+    <section class="section section-alt" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">⭐ آراء <span class="gradient-text">عملائنا</span></h2>
+          <p class="section-desc">آلاف العملاء وثقوا بنا — وهذا ما قالوه عنا</p>
+        </div>
+        <div class="reviews-grid">
+          <div class="review-card"><div class="review-stars">★★★★★</div><p>"أسرع متجر تعاملت معه! وصلني الحساب خلال دقيقتين والسعر ممتاز جدًا."</p><span class="review-author">— عبدالله، السعودية</span></div>
+          <div class="review-card"><div class="review-stars">★★★★★</div><p>"خدمة العملاء راقية جدًا وردوا علي بسرعة. أنصح فيه بكل ثقة 👌"</p><span class="review-author">— سارة، الإمارات</span></div>
+          <div class="review-card"><div class="review-stars">★★★★★</div><p>"أفضل أسعار لقيتها، والمنتج مطابق تمامًا للوصف. تجربة رائعة."</p><span class="review-author">— محمد، الكويت</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== تواصل معنا ===== -->
+    <section class="section" id="contact">
+      <div class="container contact-wrap">
+        <div class="section-head">
+          <h2 class="section-title">📩 تواصل <span class="gradient-text">معنا</span></h2>
+          <p class="section-desc">فريقنا جاهز للرد على استفساراتك في أي وقت</p>
+        </div>
+        <div class="contact-grid">
+          <a class="contact-card" href="https://wa.me/" target="_blank" rel="noopener"><span>💬</span><b>واتساب</b><small>رد فوري</small></a>
+          <a class="contact-card" href="https://t.me/" target="_blank" rel="noopener"><span>✈️</span><b>تيليجرام</b><small>دعم فني</small></a>
+          <a class="contact-card" href="mailto:support@renstore.com"><span>📧</span><b>البريد الإلكتروني</b><small>support@renstore.com</small></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== الفوتر ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="logo"><span class="logo-badge">R</span><span class="logo-text">Ren <em>Store</em></span></div>
+        <p>متجرك الأول لبيع حسابات روبلوكس والروبلوكس والعناصر بأسعار منافسة وجودة لا تُضاهى. 👑</p>
+      </div>
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <a href="#home">الرئيسية</a>
+        <a href="#products">المنتجات</a>
+        <a href="#payments">طرق الدفع</a>
+        <a href="#contact">تواصل معنا</a>
+      </div>
+      <div class="footer-col">
+        <h4>الأقسام</h4>
+        <a href="#products">حسابات روبلوكس</a>
+        <a href="#products">روبلوكس R$</a>
+        <a href="#products">عناصر ومنتجات</a>
+        <a href="#products">عضويات VIP</a>
+      </div>
+      <div class="footer-col">
+        <h4>مشاركة المتجر</h4>
+        <p class="footer-share-text">انشر المتجر لصديقك 👇</p>
+        <div class="share-buttons">
+          <button class="share-btn" id="shareCopy">🔗 نسخ الرابط</button>
+          <a class="share-btn wa" id="shareWhats" href="#" target="_blank" rel="noopener">واتساب</a>
+          <a class="share-btn tg" id="shareTele" href="#" target="_blank" rel="noopener">تيليجرام</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Ren Store — جميع الحقوق محفوظة 💜</span>
+      <button class="footer-admin" id="adminOpenBtn2">⚙️ دخول الأدمن</button>
+    </div>
+  </footer>
+
+  <!-- ===== نافذة السلة ===== -->
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سلة التسوق">
+    <div class="drawer-head">
+      <h3>🛒 سلة التسوق</h3>
+      <button class="close-btn" id="cartCloseBtn" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty">
+      <span>🛍️</span>
+      <p>سلتك فارغة حاليًا</p>
+      <button class="btn btn-primary" id="cartShopBtn">تسوّق الآن</button>
+    </div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-total-row"><span>المجموع</span><b id="cartTotal">$0.00</b></div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">إتمام الشراء ✨</button>
+    </div>
+  </aside>
+
+  <!-- ===== نافذة الدفع ===== -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button class="close-btn modal-close" data-close="checkoutModal" aria-label="إغلاق">✕</button>
+      <h3 class="modal-title">🧾 إتمام الشراء</h3>
+      <form id="checkoutForm" novalidate>
+        <label class="field">
+          <span>الاسم الكامل</span>
+          <input type="text" id="coName" required placeholder="اكتب اسمك هنا">
+        </label>
+        <label class="field">
+          <span>وسيلة التواصل (واتساب / تيليجرام)</span>
+          <input type="text" id="coContact" required placeholder="رقم الواتساب أو معرف التيليجرام">
+        </label>
+        <label class="field">
+          <span>طريقة الدفع</span>
+          <select id="coMethod" required>
+            <option value="">— اختر طريقة الدفع —</option>
+            <option value="PayPal">PayPal</option>
+            <option value="Apple Pay">Apple Pay</option>
+            <option value="Visa / Mastercard">Visa / Mastercard</option>
+            <option value="STC Pay">STC Pay</option>
+            <option value="تحويل بنكي">تحويل بنكي</option>
+            <option value="USDT / Crypto">USDT / Crypto</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>ملاحظات (اختياري)</span>
+          <textarea id="coNotes" rows="2" placeholder="أي تفاصيل إضافية..."></textarea>
+        </label>
+        <div class="checkout-summary" id="checkoutSummary"></div>
+        <button type="submit" class="btn btn-primary btn-block btn-lg">✅ تأكيد الطلب</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== نافذة نجاح الطلب ===== -->
+  <div class="modal" id="successModal" role="dialog" aria-modal="true">
+    <div class="modal-box modal-sm">
+      <div class="success-icon">✅</div>
+      <h3 class="modal-title">تم استلام طلبك بنجاح!</h3>
+      <p class="success-text">شكرًا لك <b id="successName"></b> — رقم طلبك <b id="successId"></b>.<br>سنتواصل معك قريبًا عبر وسيلتك المُدخلة لتسليم الطلب.</p>
+      <button class="btn btn-primary btn-block" data-close="successModal">حسنًا</button>
+    </div>
+  </div>
+
+  <!-- ===== نافذة تسجيل دخول الأدمن ===== -->
+  <div class="modal" id="adminModal" role="dialog" aria-modal="true">
+    <div class="modal-box modal-sm">
+      <button class="close-btn modal-close" data-close="adminModal" aria-label="إغلاق">✕</button>
+      <div class="admin-lock">🔐</div>
+      <h3 class="modal-title">دخول إدارة المتجر</h3>
+      <p class="modal-sub">لوحة تحكم Ren Store — للمسؤول فقط</p>
+      <form id="adminLoginForm" novalidate>
+        <label class="field">
+          <span>اسم المستخدم</span>
+          <input type="text" id="admUser" required placeholder="اسم المستخدم" autocomplete="username">
+        </label>
+        <label class="field">
+          <span>كلمة المرور</span>
+          <input type="password" id="admPass" required placeholder="كلمة المرور" autocomplete="current-password">
+        </label>
+        <p class="form-error" id="admError"></p>
+        <button type="submit" class="btn btn-primary btn-block">دخول اللوحة ⚙️</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== لوحة الأدمن ===== -->
+  <div class="admin-panel" id="adminPanel" aria-label="لوحة الأدمن">
+    <div class="admin-top">
+      <div class="logo"><span class="logo-badge">R</span><span class="logo-text">Ren <em>Admin</em></span></div>
+      <div class="admin-top-actions">
+        <span class="admin-hello">مرحبًا، <b id="adminHello">admin</b></span>
+        <button class="btn btn-ghost btn-sm" id="adminLogoutBtn">خروج</button>
+        <button class="close-btn" id="adminPanelClose" aria-label="إغلاق">✕</button>
+      </div>
+    </div>
+
+    <div class="admin-body">
+      <nav class="admin-tabs" id="adminTabs">
+        <button class="admin-tab active" data-tab="dash">📊 الإحصائيات</button>
+        <button class="admin-tab" data-tab="orders">🧾 الطلبات</button>
+        <button class="admin-tab" data-tab="visitors">👥 الزوار</button>
+        <button class="admin-tab" data-tab="products">📦 المنتجات</button>
+        <button class="admin-tab" data-tab="settings">⚙️ الإعدادات</button>
+      </nav>
+
+      <div class="admin-content">
+        <!-- الإحصائيات -->
+        <section class="tab-page active" id="tab-dash">
+          <div class="kpi-grid">
+            <div class="kpi"><span class="kpi-icon">💰</span><div><b id="kpiRevenue">$0</b><small>إجمالي المبيعات</small></div></div>
+            <div class="kpi"><span class="kpi-icon">🧾</span><div><b id="kpiOrders">0</b><small>عدد الطلبات</small></div></div>
+            <div class="kpi"><span class="kpi-icon">👥</span><div><b id="kpiVisitors">0</b><small>الزوار</small></div></div>
+            <div class="kpi"><span class="kpi-icon">🛍️</span><div><b id="kpiProducts">0</b><small>المنتجات</small></div></div>
+          </div>
+          <div class="panel-card">
+            <h4>📈 آخر الطلبات</h4>
+            <div class="table-wrap"><table class="admin-table" id="recentOrdersTable">
+              <thead><tr><th>#</th><th>العميل</th><th>المنتج</th><th>المبلغ</th><th>الدفع</th><th>الحالة</th><th>التاريخ</th></tr></thead>
+              <tbody></tbody>
+            </table></div>
+          </div>
+        </section>
+
+        <!-- الطلبات -->
+        <section class="tab-page" id="tab-orders">
+          <div class="panel-card">
+            <div class="panel-head">
+              <h4>🧾 جميع الطلبات</h4>
+              <input type="search" id="orderSearch" class="admin-search" placeholder="🔍 بحث بالاسم أو الرقم...">
+            </div>
+            <div class="table-wrap"><table class="admin-table" id="ordersTable">
+              <thead><tr><th>#</th><th>العميل</th><th>التواصل</th><th>المنتجات</th><th>المبلغ</th><th>الدفع</th><th>الحالة</th><th>التاريخ</th><th>إجراء</th></tr></thead>
+              <tbody></tbody>
+            </table></div>
+            <p class="empty-note" id="ordersEmpty">لا توجد طلبات بعد 🕐</p>
+          </div>
+        </section>
+
+        <!-- الزوار -->
+        <section class="tab-page" id="tab-visitors">
+          <div class="panel-card">
+            <div class="panel-head">
+              <h4>👥 جميع الزوار الذين دخلوا المتجر</h4>
+              <button class="btn btn-ghost btn-sm" id="clearVisitorsBtn">🗑️ مسح السجل</button>
+            </div>
+            <div class="table-wrap"><table class="admin-table" id="visitorsTable">
+              <thead><tr><th>#</th><th>الاسم / المعرّف</th><th>الموقع / الجهاز</th><th>عدد الزيارات</th><th>آخر زيارة</th></tr></thead>
+              <tbody></tbody>
+            </table></div>
+            <p class="empty-note" id="visitorsEmpty">لا يوجد زوار مسجّلين بعد 👀</p>
+          </div>
+        </section>
+
+        <!-- المنتجات -->
+        <section class="tab-page" id="tab-products">
+          <div class="panel-card">
+            <div class="panel-head">
+              <h4>📦 إدارة المنتجات</h4>
+              <button class="btn btn-primary btn-sm" id="addProductBtn">＋ إضافة منتج</button>
+            </div>
+
+            <form class="product-form" id="productForm" hidden>
+              <input type="hidden" id="pfId">
+              <div class="pf-grid">
+                <label class="field"><span>اسم المنتج</span><input type="text" id="pfName" required placeholder="مثال: حساب روبلوكس VIP"></label>
+                <label class="field"><span>القسم</span>
+                  <select id="pfCat">
+                    <option value="accounts">حسابات روبلوكس</option>
+                    <option value="robux">روبلوكس R$</option>
+                    <option value="items">عناصر ومنتجات</option>
+                    <option value="vip">عضويات VIP</option>
+                  </select>
+                </label>
+                <label class="field"><span>السعر (دولار)</span><input type="number" id="pfPrice" min="0" step="0.01" required placeholder="9.99"></label>
+                <label class="field"><span>السعر قبل الخصم (اختياري)</span><input type="number" id="pfOld" min="0" step="0.01" placeholder="14.99"></label>
+                <label class="field"><span>الأيقونة (إيموجي)</span><input type="text" id="pfEmoji" maxlength="4" placeholder="👑"></label>
+                <label class="field"><span>المخزون</span><input type="number" id="pfStock" min="0" placeholder="10"></label>
+              </div>
+              <label class="field"><span>الوصف</span><textarea id="pfDesc" rows="2" placeholder="وصف قصير للمنتج..."></textarea></label>
+              <div class="pf-actions">
+                <button type="submit" class="btn btn-primary">💾 حفظ المنتج</button>
+                <button type="button" class="btn btn-ghost" id="pfCancel">إلغاء</button>
+              </div>
+            </form>
+
+            <div class="table-wrap"><table class="admin-table" id="productsTable">
+              <thead><tr><th>#</th><th>المنتج</th><th>القسم</th><th>السعر</th><th>المخزون</th><th>إجراء</th></tr></thead>
+              <tbody></tbody>
+            </table></div>
+          </div>
+        </section>
+
+        <!-- الإعدادات -->
+        <section class="tab-page" id="tab-settings">
+          <div class="panel-card">
+            <h4>🔐 تغيير بيانات الدخول</h4>
+            <form id="settingsForm" class="settings-form">
+              <label class="field"><span>اسم المستخدم الجديد</span><input type="text" id="setUser" placeholder="اتركه فارغًا إن لم ترد التغيير"></label>
+              <label class="field"><span>كلمة المرور الجديدة</span><input type="password" id="setPass" placeholder="اتركه فارغًا إن لم ترد التغيير"></label>
+              <label class="field"><span>تأكيد كلمة المرور</span><input type="password" id="setPass2" placeholder="أعد كتابة كلمة المرور الجديدة"></label>
+              <p class="form-error" id="setError"></p>
+              <p class="form-ok" id="setOk"></p>
+              <button type="submit" class="btn btn-primary">حفظ التغييرات</button>
+            </form>
+          </div>
+          <div class="panel-card">
+            <h4>📊 بيانات اللوحة</h4>
+            <p class="settings-note">الطلبات والزوار محفوظون في متصفح هذا الجهاز. للحصول على سجل دائم لكل الزوار من كل الأجهزة، اربط المتجر بقاعدة بيانات (Firebase) عند رفعه على الاستضافة.</p>
+            <div class="pf-actions">
+              <button class="btn btn-ghost btn-sm" id="exportDataBtn">⬇️ تصدير البيانات (JSON)</button>
+              <button class="btn btn-ghost btn-sm" id="resetDataBtn">🧹 إعادة ضبط الطلبات</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- زر واتساب عائم -->
+  <a class="floating-wa" href="https://wa.me/" target="_blank" rel="noopener" aria-label="واتساب">💬</a>
+
+  <!-- تنبيه -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
